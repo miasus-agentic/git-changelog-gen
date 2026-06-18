@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "git-changelog-gen"
+version = "0.1.0"
+description = "Generate beautiful changelogs from git commit history"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Version Control :: Git",
+]
+keywords = ["git", "changelog", "cli", "conventional-commits", "markdown"]
+
+[project.scripts]
+git-changelog-gen = "git_changelog_gen.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/miasus-agentic/git-changelog-gen"
+Repository = "https://github.com/miasus-agentic/git-changelog-gen"
+Issues = "https://github.com/miasus-agentic/git-changelog-gen/issues"
+
+[tool.setuptools.packages.find]
+include = ["git_changelog_gen*"]
